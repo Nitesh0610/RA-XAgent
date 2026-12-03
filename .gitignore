@@ -1,0 +1,5 @@
+data/
+__pycache__/
+*.pyc
+~$*.docx
+RA-XAgent_IJPE_manuscript.docx
